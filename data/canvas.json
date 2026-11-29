@@ -1,33 +1,6 @@
 {
- "fetched_at": "2026-11-28T12:44-08:00",
+ "fetched_at": "2026-11-29T13:08-08:00",
  "events": [
-  {
-   "uid": "event-assignment-1913601",
-   "d": "2026-10-29",
-   "t": "23:00",
-   "c": "swe",
-   "k": "other",
-   "n": null,
-   "title": "Lecture 10: Usability Fail/Success, part 2"
-  },
-  {
-   "uid": "event-assignment-override-305558",
-   "d": "2026-10-30",
-   "t": "07:00",
-   "c": "7c",
-   "k": "lab",
-   "n": null,
-   "title": "7LC Content Homework 4 - assigned week 4, due week 5"
-  },
-  {
-   "uid": "event-assignment-1942376",
-   "d": "2026-10-30",
-   "t": "12:00",
-   "c": "121",
-   "k": "hw",
-   "n": 5,
-   "title": "Homework 5"
-  },
   {
    "uid": "event-assignment-override-305724",
    "d": "2026-10-30",
@@ -479,6 +452,24 @@
    "title": "7LC Content Homework 8, due on Sunday of Thanksgiving Break (Nov 29, 11:59pm)"
   },
   {
+   "uid": "event-assignment-1954401",
+   "d": "2026-11-30",
+   "t": "13:00",
+   "c": "140",
+   "k": "other",
+   "n": null,
+   "title": "Discussion Mon 11/30"
+  },
+  {
+   "uid": "event-assignment-1954400",
+   "d": "2026-11-30",
+   "t": "13:00",
+   "c": "140",
+   "k": "quiz",
+   "n": 7,
+   "title": "Quiz 7"
+  },
+  {
    "uid": "event-assignment-1952045",
    "d": "2026-11-30",
    "t": "21:00",
@@ -522,6 +513,15 @@
    "k": "other",
    "n": null,
    "title": "Mid-quarter evaluative feedback"
+  },
+  {
+   "uid": "event-assignment-1954399",
+   "d": "2026-12-02",
+   "t": null,
+   "c": "140",
+   "k": "read",
+   "n": null,
+   "title": "Read Sec. 19"
   },
   {
    "uid": "event-assignment-override-305658",
