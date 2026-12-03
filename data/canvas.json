@@ -1,33 +1,6 @@
 {
- "fetched_at": "2026-12-02T03:34-08:00",
+ "fetched_at": "2026-12-03T07:37-08:00",
  "events": [
-  {
-   "uid": "event-assignment-1942534",
-   "d": "2026-11-02",
-   "t": "12:00",
-   "c": "140",
-   "k": "hw",
-   "n": 5,
-   "title": "Homework 5"
-  },
-  {
-   "uid": "event-assignment-1944536",
-   "d": "2026-11-02",
-   "t": "13:00",
-   "c": "140",
-   "k": "other",
-   "n": null,
-   "title": "Discussion Mon 11/2"
-  },
-  {
-   "uid": "event-assignment-1944538",
-   "d": "2026-11-02",
-   "t": "13:00",
-   "c": "140",
-   "k": "quiz",
-   "n": 4,
-   "title": "Quiz 4"
-  },
   {
    "uid": "event-assignment-1913591",
    "d": "2026-11-03",
