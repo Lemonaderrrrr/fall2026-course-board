@@ -1,24 +1,6 @@
 {
- "fetched_at": "2026-12-03T07:37-08:00",
+ "fetched_at": "2026-12-04T13:22-08:00",
  "events": [
-  {
-   "uid": "event-assignment-1913591",
-   "d": "2026-11-03",
-   "t": "23:30",
-   "c": "swe",
-   "k": "other",
-   "n": null,
-   "title": "Lecture 11: Testing ToDo List App"
-  },
-  {
-   "uid": "event-assignment-1944537",
-   "d": "2026-11-04",
-   "t": "13:00",
-   "c": "140",
-   "k": "other",
-   "n": null,
-   "title": "Discussion Wed 11/4"
-  },
   {
    "uid": "event-assignment-1944532",
    "d": "2026-11-04",
@@ -479,6 +461,15 @@
    "title": "Lecture 18: Takeaways from Inf 43"
   },
   {
+   "uid": "event-assignment-1958615",
+   "d": "2026-12-03",
+   "t": null,
+   "c": "121",
+   "k": "quiz",
+   "n": 8,
+   "title": "Quiz 8"
+  },
+  {
    "uid": "event-assignment-override-305658",
    "d": "2026-12-04",
    "t": "12:00",
@@ -513,6 +504,15 @@
    "k": "final",
    "n": null,
    "title": "Quiz 10 - Cumulative Final"
+  },
+  {
+   "uid": "event-assignment-1929616",
+   "d": "2026-12-11",
+   "t": "22:00",
+   "c": "105",
+   "k": "lab",
+   "n": null,
+   "title": "105LA Computer Assignment 4"
   }
  ]
 }
