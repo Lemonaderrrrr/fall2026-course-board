@@ -1,42 +1,6 @@
 {
- "fetched_at": "2026-12-06T13:04-08:00",
+ "fetched_at": "2026-12-07T18:47-08:00",
  "events": [
-  {
-   "uid": "event-assignment-override-305748",
-   "d": "2026-11-06",
-   "t": "13:30",
-   "c": "7c",
-   "k": "lab",
-   "n": null,
-   "title": "7LC Pretest Lab 6 - Week 6 (TAKE IN CLASS)"
-  },
-  {
-   "uid": "event-assignment-override-305458",
-   "d": "2026-11-06",
-   "t": "15:20",
-   "c": "7c",
-   "k": "lab",
-   "n": null,
-   "title": "7LC Classwork 6 Upload (group tutorial here)"
-  },
-  {
-   "uid": "event-assignment-1944533",
-   "d": "2026-11-06",
-   "t": "16:00",
-   "c": "140",
-   "k": "read",
-   "n": null,
-   "title": "Read Sec. 14"
-  },
-  {
-   "uid": "event-assignment-1913576",
-   "d": "2026-11-06",
-   "t": "16:00",
-   "c": "swe",
-   "k": "quiz",
-   "n": 6,
-   "title": "QUIZ 6 - Testing1"
-  },
   {
    "uid": "event-assignment-1913613",
    "d": "2026-11-08",
