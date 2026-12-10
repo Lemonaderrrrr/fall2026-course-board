@@ -1,33 +1,6 @@
 {
- "fetched_at": "2026-12-08T15:54-08:00",
+ "fetched_at": "2026-12-09T19:56-08:00",
  "events": [
-  {
-   "uid": "event-assignment-1913613",
-   "d": "2026-11-08",
-   "t": null,
-   "c": "swe",
-   "k": "hw",
-   "n": 2,
-   "title": "Homework 2B: Version Control with Git, part B"
-  },
-  {
-   "uid": "event-assignment-1944530",
-   "d": "2026-11-09",
-   "t": "12:00",
-   "c": "140",
-   "k": "hw",
-   "n": 6,
-   "title": "Homework 6"
-  },
-  {
-   "uid": "event-assignment-1947119",
-   "d": "2026-11-09",
-   "t": "17:00",
-   "c": "140",
-   "k": "mid",
-   "n": null,
-   "title": "Midterm 2"
-  },
   {
    "uid": "event-assignment-1929614",
    "d": "2026-11-09",
