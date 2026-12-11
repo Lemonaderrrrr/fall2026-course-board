@@ -1,15 +1,6 @@
 {
- "fetched_at": "2026-12-09T19:56-08:00",
+ "fetched_at": "2026-12-10T22:24-08:00",
  "events": [
-  {
-   "uid": "event-assignment-1929614",
-   "d": "2026-11-09",
-   "t": "22:00",
-   "c": "105",
-   "k": "lab",
-   "n": null,
-   "title": "105LA Computer Assignment 2"
-  },
   {
    "uid": "event-assignment-1948497",
    "d": "2026-11-10",
@@ -414,6 +405,15 @@
    "k": "final",
    "n": null,
    "title": "Quiz 10 - Cumulative Final"
+  },
+  {
+   "uid": "event-assignment-1963231",
+   "d": "2026-12-09",
+   "t": "18:00",
+   "c": "140",
+   "k": "final",
+   "n": null,
+   "title": "Final exam"
   },
   {
    "uid": "event-assignment-1929616",
