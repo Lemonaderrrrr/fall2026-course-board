@@ -1,33 +1,6 @@
 {
- "fetched_at": "2026-12-10T22:24-08:00",
+ "fetched_at": "2026-12-11T22:21-08:00",
  "events": [
-  {
-   "uid": "event-assignment-1948497",
-   "d": "2026-11-10",
-   "t": null,
-   "c": "121",
-   "k": "quiz",
-   "n": 5,
-   "title": "Quiz 5"
-  },
-  {
-   "uid": "event-assignment-1913604",
-   "d": "2026-11-10",
-   "t": null,
-   "c": "swe",
-   "k": "other",
-   "n": null,
-   "title": "Lecture 13: Testing Matrix"
-  },
-  {
-   "uid": "event-assignment-1913569",
-   "d": "2026-11-12",
-   "t": null,
-   "c": "swe",
-   "k": "other",
-   "n": null,
-   "title": "Lecture 14: Node/Edge Coverage"
-  },
   {
    "uid": "event-assignment-override-305598",
    "d": "2026-11-13",
@@ -56,15 +29,6 @@
    "title": "Read Sec. 15 (Just the part on alternating series)"
   },
   {
-   "uid": "event-assignment-1913600",
-   "d": "2026-11-13",
-   "t": "16:00",
-   "c": "swe",
-   "k": "quiz",
-   "n": 7,
-   "title": "QUIZ 7 - Testing 2"
-  },
-  {
    "uid": "event-assignment-1899629",
    "d": "2026-11-13",
    "t": null,
@@ -81,15 +45,6 @@
    "k": "lab",
    "n": null,
    "title": "7LC Classwork 7 Upload (group tutorial here) - DUE DATE AT THE END OF THE WEEK FOR THIS WEEK ONLY"
-  },
-  {
-   "uid": "event-assignment-1913614",
-   "d": "2026-11-15",
-   "t": null,
-   "c": "swe",
-   "k": "hw",
-   "n": 2,
-   "title": "Homework 2C: Version Control with Git, Part C"
   },
   {
    "uid": "event-assignment-1947120",
@@ -119,15 +74,6 @@
    "title": "Quiz 5"
   },
   {
-   "uid": "event-assignment-1913585",
-   "d": "2026-11-17",
-   "t": "23:30",
-   "c": "swe",
-   "k": "other",
-   "n": null,
-   "title": "Lecture 15: SW Process Question"
-  },
-  {
    "uid": "event-assignment-1952791",
    "d": "2026-11-17",
    "t": null,
@@ -153,15 +99,6 @@
    "k": "read",
    "n": null,
    "title": "Read Sec. 17"
-  },
-  {
-   "uid": "event-assignment-1913590",
-   "d": "2026-11-19",
-   "t": "23:00",
-   "c": "swe",
-   "k": "other",
-   "n": null,
-   "title": "Lecture 16: Describe Spiral Process"
   },
   {
    "uid": "event-assignment-override-305607",
@@ -198,15 +135,6 @@
    "k": "lab",
    "n": null,
    "title": "7LC Classwork 8 Upload (group tutorial here)"
-  },
-  {
-   "uid": "event-assignment-1913577",
-   "d": "2026-11-20",
-   "t": "16:00",
-   "c": "swe",
-   "k": "quiz",
-   "n": 8,
-   "title": "QUIZ 8 - Process Models"
   },
   {
    "uid": "event-assignment-1949187",
@@ -254,15 +182,6 @@
    "title": "Quiz 7"
   },
   {
-   "uid": "event-assignment-1913615",
-   "d": "2026-11-26",
-   "t": null,
-   "c": "swe",
-   "k": "hw",
-   "n": 3,
-   "title": "Homework 3: Black-Box Testing of Achieve"
-  },
-  {
    "uid": "event-assignment-1899615",
    "d": "2026-11-29",
    "t": null,
@@ -308,24 +227,6 @@
    "title": "Homework 9"
   },
   {
-   "uid": "event-assignment-1913606",
-   "d": "2026-12-01",
-   "t": "23:30",
-   "c": "swe",
-   "k": "other",
-   "n": null,
-   "title": "Lecture 17: Quick Write: Extreme Programming (XP)"
-  },
-  {
-   "uid": "event-assignment-1913610",
-   "d": "2026-12-01",
-   "t": null,
-   "c": "swe",
-   "k": "other",
-   "n": null,
-   "title": "EEE Course Evaluation"
-  },
-  {
    "uid": "event-assignment-1929615",
    "d": "2026-12-02",
    "t": "22:00",
@@ -335,15 +236,6 @@
    "title": "105LA Computer Assignment 3"
   },
   {
-   "uid": "event-assignment-1913580",
-   "d": "2026-12-02",
-   "t": "23:30",
-   "c": "swe",
-   "k": "other",
-   "n": null,
-   "title": "Mid-quarter evaluative feedback"
-  },
-  {
    "uid": "event-assignment-1954399",
    "d": "2026-12-02",
    "t": null,
@@ -351,15 +243,6 @@
    "k": "read",
    "n": null,
    "title": "Read Sec. 19"
-  },
-  {
-   "uid": "event-assignment-1913579",
-   "d": "2026-12-03",
-   "t": "23:30",
-   "c": "swe",
-   "k": "other",
-   "n": null,
-   "title": "Lecture 18: Takeaways from Inf 43"
   },
   {
    "uid": "event-assignment-1958615",
@@ -389,24 +272,6 @@
    "title": "7LC Final Exam Group In-Class Fall 2026"
   },
   {
-   "uid": "event-assignment-1913608",
-   "d": "2026-12-04",
-   "t": "16:00",
-   "c": "swe",
-   "k": "quiz",
-   "n": 9,
-   "title": "QUIZ 9 - Process Models/MoorsLaw"
-  },
-  {
-   "uid": "event-assignment-1913592",
-   "d": "2026-12-08",
-   "t": "12:30",
-   "c": "swe",
-   "k": "final",
-   "n": null,
-   "title": "Quiz 10 - Cumulative Final"
-  },
-  {
    "uid": "event-assignment-1963231",
    "d": "2026-12-09",
    "t": "18:00",
@@ -414,15 +279,6 @@
    "k": "final",
    "n": null,
    "title": "Final exam"
-  },
-  {
-   "uid": "event-assignment-1929616",
-   "d": "2026-12-11",
-   "t": "22:00",
-   "c": "105",
-   "k": "lab",
-   "n": null,
-   "title": "105LA Computer Assignment 4"
   }
  ]
 }
