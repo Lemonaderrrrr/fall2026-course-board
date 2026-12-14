@@ -1,33 +1,6 @@
 {
- "fetched_at": "2026-12-12T21:03-08:00",
+ "fetched_at": "2026-12-13T20:08-08:00",
  "events": [
-  {
-   "uid": "event-assignment-override-305598",
-   "d": "2026-11-13",
-   "t": "07:00",
-   "c": "7c",
-   "k": "lab",
-   "n": null,
-   "title": "7LC Content Homework 6 - assigned week 6, due week 7"
-  },
-  {
-   "uid": "event-assignment-1946170",
-   "d": "2026-11-13",
-   "t": "12:00",
-   "c": "121",
-   "k": "hw",
-   "n": 6,
-   "title": "Homework 6"
-  },
-  {
-   "uid": "event-assignment-1947121",
-   "d": "2026-11-13",
-   "t": "16:00",
-   "c": "140",
-   "k": "read",
-   "n": null,
-   "title": "Read Sec. 15 (Just the part on alternating series)"
-  },
   {
    "uid": "event-assignment-1899629",
    "d": "2026-11-13",
