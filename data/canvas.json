@@ -1,24 +1,6 @@
 {
- "fetched_at": "2026-12-13T20:08-08:00",
+ "fetched_at": "2026-12-15T02:33-08:00",
  "events": [
-  {
-   "uid": "event-assignment-1899629",
-   "d": "2026-11-13",
-   "t": null,
-   "c": "7c",
-   "k": "lab",
-   "n": null,
-   "title": "7LC Pretest Lab 7 - Week 7 (TAKE IN CLASS) (SKIP IN Fall 2026, full credit)"
-  },
-  {
-   "uid": "event-assignment-1899651",
-   "d": "2026-11-14",
-   "t": null,
-   "c": "7c",
-   "k": "lab",
-   "n": null,
-   "title": "7LC Classwork 7 Upload (group tutorial here) - DUE DATE AT THE END OF THE WEEK FOR THIS WEEK ONLY"
-  },
   {
    "uid": "event-assignment-1947120",
    "d": "2026-11-16",
@@ -252,6 +234,15 @@
    "k": "final",
    "n": null,
    "title": "Final exam"
+  },
+  {
+   "uid": "event-assignment-1965016",
+   "d": "2026-12-11",
+   "t": "10:00",
+   "c": "121",
+   "k": "final",
+   "n": null,
+   "title": "Final"
   }
  ]
 }
