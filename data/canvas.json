@@ -1,33 +1,6 @@
 {
- "fetched_at": "2026-12-16T13:30-08:00",
+ "fetched_at": "2026-12-18T09:58-08:00",
  "events": [
-  {
-   "uid": "event-assignment-1952791",
-   "d": "2026-11-17",
-   "t": null,
-   "c": "121",
-   "k": "quiz",
-   "n": 6,
-   "title": "Quiz 6"
-  },
-  {
-   "uid": "event-assignment-1949190",
-   "d": "2026-11-18",
-   "t": "13:00",
-   "c": "140",
-   "k": "other",
-   "n": null,
-   "title": "Discussion Wed 11/18"
-  },
-  {
-   "uid": "event-assignment-1949189",
-   "d": "2026-11-18",
-   "t": "16:00",
-   "c": "140",
-   "k": "read",
-   "n": null,
-   "title": "Read Sec. 17"
-  },
   {
    "uid": "event-assignment-override-305607",
    "d": "2026-11-20",
@@ -36,15 +9,6 @@
    "k": "lab",
    "n": null,
    "title": "7LC Content Homework 7 - assigned week 7, due week 8"
-  },
-  {
-   "uid": "event-assignment-1948514",
-   "d": "2026-11-20",
-   "t": "12:00",
-   "c": "121",
-   "k": "hw",
-   "n": 7,
-   "title": "Homework 7"
   },
   {
    "uid": "event-assignment-override-305776",
@@ -65,51 +29,6 @@
    "title": "7LC Classwork 8 Upload (group tutorial here)"
   },
   {
-   "uid": "event-assignment-1949187",
-   "d": "2026-11-23",
-   "t": "12:00",
-   "c": "140",
-   "k": "hw",
-   "n": 8,
-   "title": "Homework 8"
-  },
-  {
-   "uid": "event-assignment-1952327",
-   "d": "2026-11-23",
-   "t": "13:00",
-   "c": "140",
-   "k": "other",
-   "n": null,
-   "title": "Discussion Mon 11/23"
-  },
-  {
-   "uid": "event-assignment-1952328",
-   "d": "2026-11-23",
-   "t": "13:00",
-   "c": "140",
-   "k": "quiz",
-   "n": 6,
-   "title": "Quiz 6"
-  },
-  {
-   "uid": "event-assignment-1952325",
-   "d": "2026-11-23",
-   "t": null,
-   "c": "140",
-   "k": "read",
-   "n": null,
-   "title": "Read Sec. 18"
-  },
-  {
-   "uid": "event-assignment-1955466",
-   "d": "2026-11-24",
-   "t": null,
-   "c": "121",
-   "k": "quiz",
-   "n": 7,
-   "title": "Quiz 7"
-  },
-  {
    "uid": "event-assignment-1899615",
    "d": "2026-11-29",
    "t": null,
@@ -117,69 +36,6 @@
    "k": "lab",
    "n": null,
    "title": "7LC Content Homework 8, due on Sunday of Thanksgiving Break (Nov 29, 11:59pm)"
-  },
-  {
-   "uid": "event-assignment-1954401",
-   "d": "2026-11-30",
-   "t": "13:00",
-   "c": "140",
-   "k": "other",
-   "n": null,
-   "title": "Discussion Mon 11/30"
-  },
-  {
-   "uid": "event-assignment-1954400",
-   "d": "2026-11-30",
-   "t": "13:00",
-   "c": "140",
-   "k": "quiz",
-   "n": 7,
-   "title": "Quiz 7"
-  },
-  {
-   "uid": "event-assignment-1952045",
-   "d": "2026-11-30",
-   "t": "21:00",
-   "c": "121",
-   "k": "hw",
-   "n": 8,
-   "title": "Homework 8"
-  },
-  {
-   "uid": "event-assignment-1952329",
-   "d": "2026-12-01",
-   "t": "12:00",
-   "c": "140",
-   "k": "hw",
-   "n": 9,
-   "title": "Homework 9"
-  },
-  {
-   "uid": "event-assignment-1929615",
-   "d": "2026-12-02",
-   "t": "22:00",
-   "c": "105",
-   "k": "lab",
-   "n": null,
-   "title": "105LA Computer Assignment 3"
-  },
-  {
-   "uid": "event-assignment-1954399",
-   "d": "2026-12-02",
-   "t": null,
-   "c": "140",
-   "k": "read",
-   "n": null,
-   "title": "Read Sec. 19"
-  },
-  {
-   "uid": "event-assignment-1958615",
-   "d": "2026-12-03",
-   "t": null,
-   "c": "121",
-   "k": "quiz",
-   "n": 8,
-   "title": "Quiz 8"
   },
   {
    "uid": "event-assignment-override-305658",
@@ -198,24 +54,6 @@
    "k": "lab",
    "n": null,
    "title": "7LC Final Exam Group In-Class Fall 2026"
-  },
-  {
-   "uid": "event-assignment-1963231",
-   "d": "2026-12-09",
-   "t": "18:00",
-   "c": "140",
-   "k": "final",
-   "n": null,
-   "title": "Final exam"
-  },
-  {
-   "uid": "event-assignment-1965016",
-   "d": "2026-12-11",
-   "t": "10:00",
-   "c": "121",
-   "k": "final",
-   "n": null,
-   "title": "Final"
   }
  ]
 }
