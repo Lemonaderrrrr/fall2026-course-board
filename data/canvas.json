@@ -1,24 +1,6 @@
 {
- "fetched_at": "2026-12-20T09:36-08:00",
+ "fetched_at": "2026-12-21T13:26-08:00",
  "events": [
-  {
-   "uid": "event-assignment-override-305776",
-   "d": "2026-11-20",
-   "t": "13:30",
-   "c": "7c",
-   "k": "lab",
-   "n": null,
-   "title": "7LC Pretest Lab 8 - Week 8 (TAKE IN CLASS)"
-  },
-  {
-   "uid": "event-assignment-override-305478",
-   "d": "2026-11-20",
-   "t": "15:20",
-   "c": "7c",
-   "k": "lab",
-   "n": null,
-   "title": "7LC Classwork 8 Upload (group tutorial here)"
-  },
   {
    "uid": "event-assignment-1899615",
    "d": "2026-11-29",
