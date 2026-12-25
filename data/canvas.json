@@ -1,15 +1,6 @@
 {
- "fetched_at": "2026-12-24T11:23-08:00",
+ "fetched_at": "2026-12-25T11:11-08:00",
  "events": [
-  {
-   "uid": "event-assignment-1955466",
-   "d": "2026-11-24",
-   "t": null,
-   "c": "121",
-   "k": "quiz",
-   "n": 7,
-   "title": "Quiz 7"
-  },
   {
    "uid": "event-assignment-1899615",
    "d": "2026-11-29",
